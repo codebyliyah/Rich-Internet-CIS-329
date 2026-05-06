@@ -1,0 +1,87 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans);
+@import url(https://fonts.googleapis.com/css?family=Lobster);
+
+p, h1, h2, h3, ul, li, body {
+    padding: 0;
+    margin: 0;    
+}
+
+h1, h2, h3, nav, footer {
+ font-family: Lobster, Cambria, "Times New Roman", serif;
+ color: #FAFAFA;   
+}
+
+body {
+   font-family: "Open Sans", Verdana, Arial, sans-serif;
+   font-size: 100%;
+   background: linear-gradient(to bottom, #B9D9EB, #5D8AA8); /* Light blue to deeper blue */
+   min-height: 100vh;
+}
+
+header {
+    padding: 15px;
+    width: auto; 
+    margin: 0 0;
+    height: 70px; /* Increased slightly for the stripes */
+    background: repeating-linear-gradient(
+        45deg,
+        #1A1A1B,
+        #1A1A1B 15px,
+        #5D8AA8 15px,
+        #5D8AA8 30px
+    );
+}
+
+header h2 {    
+    float: left;
+    font-size: 28pt;  
+    margin-left: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Makes text pop against stripes */
+}
+
+header nav {
+    float: right;  
+    margin: 10px 15px 10px 10px;
+}
+
+main {
+    margin: 20px 10px;
+}
+
+section {
+   margin: 1em auto;
+   clear: left;
+   width: 90%;    
+}
+
+section h1 {
+    margin-left: 0.5em; 
+    font-size: 24pt;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+figure {
+    float: left; 
+    width: 31%; 
+    margin: 1%;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* Ensure videos fit inside figures */
+video {
+    width: 100%;
+    height: auto;
+}
+
+figcaption {
+   margin-top: 10px;
+   margin-bottom: 1em;
+   font-size: 0.9em;
+}
+
+figcaption a {
+    color: #1A1A1B;
+}

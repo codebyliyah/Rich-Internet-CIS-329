@@ -1,0 +1,118 @@
+/*
+  Project #1 - Art Museum Gallery Page
+  Filename: styles.css
+*/
+
+/* Reset and Base Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9f9; /* Light gray page background */
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Requirement: Center the article and set width to 800px */
+article {
+    width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+/* Ensure the hero image fills the container */
+.hero {
+    width: 100%;
+    display: block;
+}
+
+/* Requirement: Typography & Header Styles */
+h1 {
+    color: #9f2042; /* Crimson accent color from Figure 4.41 */
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 30px 60px 0 60px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #a9a9ba; /* Horizontal line under title */
+}
+
+#details {
+    text-align: center;
+    color: #a9a9ba;
+    font-style: italic;
+    margin: 15px 0 30px 0;
+    font-size: 16px;
+}
+
+p {
+    padding: 0 60px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Requirement: Blockquote styling (the gray box) */
+blockquote {
+    background-color: #f9f9f9;
+    border: 1px solid #ececec;
+    margin: 30px 60px;
+    padding: 25px;
+    text-align: center;
+    font-style: italic;
+    color: #444;
+}
+
+/* Requirement: Button/Link styling */
+#buttons {
+    text-align: center;
+    margin: 40px 0;
+}
+
+#buttons a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ec8295;
+    border: 1px solid #ececec;
+    padding: 10px 25px;
+    margin: 0 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Requirement: Hover behavior for buttons */
+#buttons a:hover {
+    background-color: #ec8295;
+    color: white;
+    border-color: #ec8295;
+}
+
+/* Requirement: Footer styling */
+footer {
+    background-color: #29293a; /* Dark navy background */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 0 0 10px 0;
+    color: #a9a9ba;
+}
+
+footer a {
+    color: #ec8295;
+    text-decoration: none;
+    padding: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}

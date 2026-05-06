@@ -1,0 +1,138 @@
+/* ch04-proj3.css */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url('images/florence.jpg'); 
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 500px;
+    color: white;
+    position: relative;
+}
+
+nav {
+    background-image: url('images/logo.svg');
+    background-repeat: no-repeat;
+    background-size: 60px;
+    background-position: 20px center;
+    padding: 20px 20px 20px 100px;
+    height: 100px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #8662C7;
+}
+
+header div {
+    margin-left: 100px;
+    padding-top: 80px;
+    width: 600px;
+}
+
+header h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+header a {
+    display: inline-block;
+    background-color: #51279B;
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Card Section */
+main {
+    width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 300px;
+    margin: 10px;
+    background-color: white;
+    text-align: left;
+    vertical-align: top;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card div {
+    padding: 15px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.card .description {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+    height: 50px;
+}
+
+.card .social {
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+    margin-top: 10px;
+    font-size: 10px;
+    color: #999;
+}
+
+.heart {
+    background-image: url('images/heart.svg');
+    background-repeat: no-repeat;
+    background-size: 12px;
+    background-position: left center;
+    padding-left: 18px;
+}

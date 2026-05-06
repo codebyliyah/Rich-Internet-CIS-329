@@ -1,0 +1,80 @@
+/* Requirement 3: Body padding and Section width */
+body {
+    padding: 40px;
+    font-family: 'Open Sans', sans-serif; /* Example font */
+    background-color: #f4f4f4;
+}
+
+section {
+    width: 910px;
+    margin: 0 auto;
+    background-color: white;
+    text-align: center;
+}
+
+/* Requirement 4: Column Layout */
+.column {
+    display: inline-block; /* Essential for horizontal alignment */
+    width: 300px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+/* Remove list bullets */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Specific styling for the featured (middle) column */
+.featured {
+    background-color: #2F4F4F;
+    color: white;
+}
+
+/* Requirement 5: Alternating list colors */
+li {
+    padding: 10px;
+}
+
+li:nth-child(even) {
+    background-color: rgba(47, 59, 64, 0.35);
+}
+
+/* Header/Pricing Colors from the prompt */
+.price {
+    font-size: 36px;
+    font-weight: 800;
+    padding: 20px 0;
+    margin: 0;
+}
+
+.price.free { background-color: #5BB189; }
+.price.standard { background-color: #4B0082; }
+.price.professional { background-color: #EC632A; }
+
+/* Button Styling */
+.column a {
+    display: block;
+    background-color: #3A6BA5;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 4px;
+}
+
+.column a:hover {
+    background-color: #437CBF;
+}
+
+/* Footer Section ("Host in Confidence") */
+.bottom-section {
+    background-color: #2F4F4F;
+    color: white;
+    padding: 40px;
+    text-align: left;
+    margin-top: 20px;
+    /* Add background-image here if you have checkmark.svg */
+}

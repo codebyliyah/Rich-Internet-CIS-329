@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Chapter 5</title>
+   <link rel="stylesheet" href="reset.css" />
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">       
+   <link rel="stylesheet" href="ch05-proj1.css" />
+</head>
+<body>
+
+    <section>
+         <h3>Data</h3>
+         <table>
+            <caption>Orders</caption>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Date</th>
+                    <th>Customer</th>
+                    <th>Country</th>
+                    <th>Progress</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>123</td>
+                    <td>Sep 12, 2017</td>
+                    <td>Jean Rousseau</td>
+                    <td>France</td>
+                    <td><progress value="80" max="100"></progress></td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                </tr>
+                <tr>
+                    <td>144</td>
+                    <td>Sep 20, 2017</td>
+                    <td>Georg Hegel</td>
+                    <td>Germany</td>
+                    <td><progress value="100" max="100"></progress></td>
+                    <td><span class="status status-shipped">Shipped</span></td>
+                </tr>
+                <tr>
+                    <td>149</td>
+                    <td>Oct 3, 2017</td>
+                    <td>John Locke</td>
+                    <td>England</td>
+                    <td><progress value="60" max="100"></progress></td>
+                    <td><span class="status status-processing">Processing</span></td>
+                </tr>
+                <tr>
+                    <td>162</td>
+                    <td>Oct 8, 2017</td>
+                    <td>Thomas Hobbes</td>
+                    <td>England</td>
+                    <td><progress value="30" max="100"></progress></td>
+                    <td><span class="status status-pending">Pending</span></td>
+                </tr>
+                <tr>
+                    <td>177</td>
+                    <td>Oct 10, 2017</td>
+                    <td>Johann Fichte</td>
+                    <td>Germany</td>
+                    <td><progress value="40" max="100"></progress></td>
+                    <td><span class="status status-pending">Pending</span></td>
+                </tr>
+            </tbody>
+         </table>
+    </section>
+    
+    <section>
+         <h3>Revise</h3>
+         <form method="GET" action="https://www.randyconnolly.com/tests/process.php">
+            <fieldset>
+                <legend>Filter Orders</legend>
+                
+                <p>
+                    <label for="client">Customer</label>
+                    <input type="text" id="client" name="client" placeholder="Enter name">
+                </p>
+                
+                <p>
+                    <label for="country">Country</label>
+                    <select id="country" name="country">
+                        <option value="0">Choose a country</option>
+                        <option value="France">France</option>
+                        <option value="Germany">Germany</option>
+                        <option value="England">England</option>
+                    </select>
+                </p>
+                
+                <p>
+                    <label>Status</label>
+                    <input type="radio" id="pending" name="type" value="pending">
+                    <label class="radio-label" for="pending">Pending</label>
+                    <input type="radio" id="processing" name="type" value="processing">
+                    <label class="radio-label" for="processing">Processing</label>
+                    <input type="radio" id="shipped" name="type" value="shipped">
+                    <label class="radio-label" for="shipped">Shipped</label>
+                </p>
+                
+                <p>
+                    <label for="date">Order Date</label>
+                    <input type="date" id="date" name="date">
+                </p>
+                
+                <button type="submit">Submit</button>
+            </fieldset>
+         </form>
+    </section>    
+
+</body>
+</html>

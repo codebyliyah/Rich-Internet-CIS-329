@@ -1,0 +1,23 @@
+@import 'base';
+@import 'components';
+
+main {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1em;
+    padding: $space-4;
+}
+
+.portfolio {
+    width: 100%;
+    th { text-align: left; border-bottom: 1px solid $color-neutral-200; padding: $space-2; }
+    td { padding: $space-2; border-bottom: 1px solid $color-neutral-100; font-size: $font-size-sm; }
+    .right { text-align: right; }
+    button { background-color: $color-primary-1-500; color: white; border: none; border-radius: 3px; padding: 2px 8px; }
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}

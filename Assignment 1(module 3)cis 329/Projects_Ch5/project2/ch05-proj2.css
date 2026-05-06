@@ -1,0 +1,121 @@
+/* --- General Page Layout --- */
+body {
+   font-family: 'Roboto', Arial, sans-serif;
+   font-size: 16px;
+   margin: 0;
+   background-color: white;
+}
+
+legend {
+   background-color: var(--color-primary-1-900);
+   color: var(--color-primary-1-050);
+   width: 100%;
+   padding: 12px 0;
+   text-align: center;
+   font-weight: 500;
+   font-size: 24px;
+   display: block;
+}
+
+fieldset {
+   margin: 10px auto;
+   background-color: var(--color-neutral-050);
+   border: solid 1px var(--color-neutral-100);
+   width: 95%;
+   padding: 0;
+}
+
+/* --- Search & Settings Bars --- */
+div#searchBox, div#settingsBox {
+   background-color: var(--color-neutral-100);
+   padding: 15px 25px;
+   display: flex;
+   align-items: center;
+}
+
+div#settingsBox {
+    border-top: 1px solid var(--color-neutral-200);
+    margin-bottom: 10px;
+}
+
+#searchBox input[type="text"] {
+    width: 250px;
+    padding: 6px;
+    margin-right: 20px;
+}
+
+.label-text { font-weight: 500; margin-right: 10px; }
+
+#searchBox label { margin: 0 15px 0 5px; font-size: 0.9rem; }
+
+.filter-btn, .apply-btn {
+    background-color: #2D6A6A;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* --- Table Design --- */
+#paintingBox { padding: 10px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    background-color: #4D7272;
+    color: white;
+    padding: 10px;
+}
+
+th {
+    background-color: #E0E7E7;
+    padding: 12px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.title-col { font-weight: 500; }
+
+/* --- THE IMAGE FIX --- */
+#paintingBox table td img {
+    width: 60px !important;    /* Forces paintings to shrink */
+    height: auto !important;
+    display: block;
+    border: 1px solid #ccc;
+    margin: 0 auto;
+}
+
+/* --- ACTION BUTTON POLISH --- */
+.action-icons {
+    white-space: nowrap;
+    width: 140px;
+}
+
+.action-icons button {
+    background-color: #A3C1AD; /* Muted teal/green */
+    border: none;
+    padding: 4px; /* Reduced padding for smaller buttons */
+    margin: 2px;
+    border-radius: 3px;
+    cursor: pointer;
+    line-height: 0; 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-icons button img {
+    width: 16px !important;   /* Icons stay tiny */
+    height: 16px !important;
+    margin: 0;
+}

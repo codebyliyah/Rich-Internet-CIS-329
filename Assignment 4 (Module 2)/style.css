@@ -1,0 +1,97 @@
+/* Unified Design: Lashed by Liyah - Blue & Black Edition */
+:root {
+    --baby-blue: #B9D9EB;      /* The Light/Baby Blue */
+    --off-white: #F8F9FA;      /* Your "White-ish" background */
+    --rich-black: #1A1A1B;     /* The Blackish accent */
+    --deep-blue: #5D8AA8;      /* For hover states and links */
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; /* Modern, clean font */
+    margin: 0;
+    background-color: var(--off-white);
+    color: var(--rich-black);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: var(--rich-black); /* Dark header look */
+    color: white;
+}
+
+.logo { 
+    font-size: 1.6rem; 
+    font-weight: 800; 
+    color: var(--baby-blue); 
+    letter-spacing: 1px;
+}
+
+.links a { 
+    margin-left: 20px; 
+    text-decoration: none; 
+    color: white; 
+    font-size: 0.85rem; 
+    text-transform: uppercase;
+}
+
+.links a:hover {
+    color: var(--baby-blue);
+}
+
+header {
+    background: linear-gradient(rgba(26, 26, 27, 0.4), rgba(26, 26, 27, 0.4)), url('images/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px 20px;
+    color: white;
+    border-bottom: 5px solid var(--baby-blue);
+}
+
+.container { width: 85%; margin: auto; padding: 40px 0; }
+
+.btn {
+    background-color: var(--baby-blue);
+    color: var(--rich-black);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 2px; /* Sharper edges for a "boss" look */
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-top: 4px solid var(--baby-blue); /* Stylish blue top-border */
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card:hover { transform: translateY(-8px); }
+
+.coupon-section { 
+    margin-bottom: 30px; 
+    background: var(--baby-blue); 
+    padding: 20px; 
+    border-radius: 5px;
+    color: var(--rich-black);
+}

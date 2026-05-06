@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Chapter 5 - Project 3</title>
+   <link rel="stylesheet" href="reset.css" />
+   <link rel="stylesheet" href="ch05-proj3.css" />
+</head>
+<body>
+<header>
+     <h1>Share Your Travels</h1>
+     <p>Let us know where you've been</p>
+</header>
+<main>
+   <section>
+      <form method="POST" action="https://www.randyconnolly.com/tests/process.php">
+         <fieldset>
+            <legend>Photo Details</legend>
+            
+            <table class="form-table">
+               <tr>
+                  <td colspan="2">
+                     <label for="title">Title</label><br>
+                     <input type="text" id="title" name="title" placeholder="Give your photo a descriptive name">
+                  </td>
+               </tr>
+               
+               <tr>
+                  <td colspan="2">
+                     <label for="description">Description</label><br>
+                     <textarea id="description" name="description" placeholder="Adding a rich description will help with search results"></textarea>
+                  </td>
+               </tr>
+               
+               <tr>
+                  <td class="half-width">
+                     <label for="continent">Continent</label><br>
+                     <select id="continent" name="continent">
+                        <option>Choose continent</option>
+                        <option value="North America">North America</option>
+                        <option value="Europe">Europe</option>
+                     </select><br>
+                     
+                     <label for="country">Country</label><br>
+                     <select id="country" name="country">
+                        <option>Choose country</option>
+                        <option value="Canada">Canada</option>
+                        <option value="USA">United States</option>
+                     </select><br>
+                     
+                     <label for="city">City</label><br>
+                     <input type="text" id="city" name="city">
+                  </td>
+                  <td class="half-width">
+                     <label>Copyright?</label><br>
+                     <input type="radio" name="copyright" value="1"> All rights reserved<br>
+                     <input type="radio" name="copyright" value="2" checked> Creative Commons<br>
+                     
+                     <br>
+                     <label>Creative Commons Types</label><br>
+                     <input type="checkbox" name="cc[]" value="1"> Attribution<br>
+                     <input type="checkbox" name="cc[]" value="2"> Noncommercial<br>
+                     <input type="checkbox" name="cc[]" value="3"> No Derivative Works
+                  </td>
+               </tr>
+               
+               <tr class="license-row">
+                  <td colspan="2">
+                     <input type="checkbox" name="accept" required> I accept the software license
+                  </td>
+               </tr>
+               
+               <tr>
+                  <td>
+                     <label for="rate">Rate this photo:</label><br>
+                     <input type="number" id="rate" name="rate" min="1" max="5" step="1">
+                     <br>
+                     <label for="color">Color Collection:</label><br>
+                     <input type="color" id="color" name="color" value="#9FA8DA">
+                  </td>
+                  <td>
+                     <label for="date">Date Taken:</label><br>
+                     <input type="date" id="date" name="date">
+                     <br>
+                     <label for="time">Time Taken:</label><br>
+                     <input type="time" id="time" name="time">
+                  </td>
+               </tr>
+               
+               <tr>
+                  <td colspan="2" class="button-row">
+                     <input type="submit" value="Submit" class="btn-submit">
+                     <input type="reset" value="Clear Form" class="btn-clear">
+                  </td>
+               </tr>
+            </table>
+         </fieldset>
+      </form>       
+   </section>
+</main>  
+</body>
+</html>

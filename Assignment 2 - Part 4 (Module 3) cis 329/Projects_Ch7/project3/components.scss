@@ -1,0 +1,62 @@
+@import 'base';
+
+// Step 1: Top-level Container
+.container {
+    display: grid;
+    grid-template-columns: 100px auto; // 100px sidebar, auto main content
+    grid-template-rows: auto 1fr;      // Header row, Content row
+    min-height: 100vh;
+    gap: 1em;
+}
+
+// Step 2: Header Flexbox
+.dashboard {
+    grid-column: span 2; // Spans across sidebar and main
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $color-primary-1-900;
+    color: white;
+    padding: $space-4;
+
+    div {
+        display: flex;
+        gap: $space-4;
+        img { width: 24px; filter: invert(1); } // Invert to make icons white
+    }
+}
+
+// Step 3: Sidebar
+.menu {
+    background-color: $color-neutral-800;
+    color: white;
+    padding: $space-4;
+    text-align: center;
+    font-size: $font-size-xs;
+
+    h2 { font-size: $font-size-sm; margin-bottom: $space-4; text-transform: uppercase; }
+
+    div {
+        margin-bottom: $space-6;
+        a { color: inherit; text-decoration: none; }
+        img { width: 20px; filter: invert(1); margin-bottom: $space-1; }
+    }
+}
+
+// Global Widget Styling
+.widget, .highlight {
+    background-color: white;
+    padding: $space-4;
+    box-shadow: $box_shadow;
+    border-radius: 4px;
+    h3 { color: $color-neutral-500; font-size: $font-size-sm; margin-bottom: $space-2; }
+}
+
+footer {
+    grid-column: span 6;
+    background-color: $color-neutral-900;
+    color: white;
+    padding: $space-4;
+    text-align: center;
+    font-size: $font-size-xs;
+}
